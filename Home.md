@@ -15,11 +15,11 @@ Adrian Flores  EE
 
 
 Table Of Contents
-1. Design
-   1.1 Mechanicals
-   1.2 Motors
-   1.3 GUI
-   1.4 OCR
-   1.5 User Interface
-   1.6 Power Distribution
+1. Design   
+   1.1 Mechanicals   
+   1.2 Motors   
+   1.3 GUI   
+   1.4 OCR   
+   1.5 User Interface   
+   1.6 Power Distribution   
 2. Test Results
