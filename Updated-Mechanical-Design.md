@@ -12,4 +12,6 @@ have been modified to make the operation smoother and faster.
    *The servo will now only push the card out enough to reveal the suit and value of the card before
     pushing it into the opposing wheels to shoot the card out   
    *The dealer will now include the wheels to shoot the card out instead of the flipper 
+## Shuffler
+   *Slight incline on the card bays to allow the cards to flow better into the shuffle
    
