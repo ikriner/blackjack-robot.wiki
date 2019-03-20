@@ -22,4 +22,4 @@ Table Of Contents (to be updated regularly)
    1.4 OCR   
    1.5 User Interface   
    1.6 Power Distribution   
-2. Test Results
+2. Updated Mechanical Design
