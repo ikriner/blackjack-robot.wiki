@@ -1,0 +1,2 @@
+# Results
+The printings came out to be warped and shrunk to much to allow for the bushing to be placed into their proper holes for the flipper. The dealer's side walls were not thick enough and resulted in the base splitting from the walls. Modified the parts, hopefully the next print will be better.
