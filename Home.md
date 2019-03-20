@@ -14,7 +14,7 @@ Adrian Flores  EE
     * Power Distribution
 
 
-Table Of Contents
+Table Of Contents (to be updated regularly)
 1. Design   
    1.1 Mechanicals   
    1.2 Motors   
